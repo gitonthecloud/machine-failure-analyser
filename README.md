@@ -1,4 +1,4 @@
-# Machine Failure Prediction: Comparing Classification Models
+# Machine Failure Analyser: Comparing Classification Model Predictions
 
 An investigation into which machine learning models best predict manufacturing machine failure from process and sensor data.
 
@@ -10,9 +10,9 @@ In this use case, it is very important to prioritise failure incidents over fals
 
 The definition of recall is:
 
-$
-\text{Recall\; (TPR)} = \frac{correctly\; classified\; actual\; positives}{all\; actual\; positives} = \frac{TP}{TP + FN}
-$
+$$
+\text{Recall (TPR)} = \frac{\text{correctly classified actual positives}}{\text{all actual positives}} = \frac{TP}{TP + FN}
+$$
 
 In simpler terms, recall cares about reducing False Negatives (FN). In this use case, it says: "When a machine has failed (or going to fail), you want the model to find them and not miss them".
 
@@ -71,9 +71,9 @@ If it is very important NOT to have false alarm, then, Logistic Regressor would 
 
 The definition of precision is:
 
-$
-\text{Precision} = \frac{correctly\; classified\; actual\; positives}{everything\; classified\; as\; positives} = \frac{TP}{TP + FP}
-$
+$$
+\text{Precision} = \frac{\text{correctly classified actual positives}}{\text{everything classified as positives}} = \frac{TP}{TP + FP}
+$$
 
 In simpler terms, precision cares about reducing False Positives (FP). In this use case, it says: "When the model says a machine is failing, you want it to really be true".
 
